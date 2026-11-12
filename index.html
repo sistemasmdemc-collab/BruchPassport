@@ -409,7 +409,7 @@ function cyc(v,canjes,list){
   const prev=[0,...list.map(x=>x[0])].filter(n=>n<=r).pop();
   return{c,r,pending,avail:pending.length,next,ring:(r-prev)/(next.to-prev)};
 }
-const REWARDS=[[3,'Almuerzo en Tanoshi','Válido de lunes a viernes.'],[5,'Un brunch gratis','Un brunch de cortesía para ti.'],[10,'1 brunch gratis + masaje de 60 minutos','Un brunch de cortesía y un masaje de 60 minutos.']];
+const REWARDS=[[3,'Almuerzo en Tanoshii','Válido de lunes a viernes.'],[5,'Un brunch gratis','Un brunch de cortesía para ti.'],[10,'1 brunch gratis + masaje de 60 minutos','Un brunch de cortesía y un masaje de 60 minutos.']];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let M={name:'Tu Nombre',first:'Tu',since:'marzo de 2026',visits:7,refs:4,code:'BRUNCH-TU-2026',last:'domingo, 4 oct'};
 if(!LIVE){try{const s=localStorage.getItem('bp_member');if(s)M=JSON.parse(s)}catch(e){}}
